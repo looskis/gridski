@@ -1,12 +1,16 @@
-<p align="center">
-  <img src="assets/gridski-icon.png" alt="gridski logo" width="128" height="128">
-</p>
+<h1>
+  <a name="gridski"></a>
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/brand/gridski-compact.jpg">
+    <img src="docs/brand/gridski.jpg" width="100%" alt="Gridski — Work in the open workbook.">
+  </picture>
+</h1>
 
-# gridski
+**Gridski** lets an AI assistant read and edit workbooks open in Excel for Mac through MCP. It works with the live workbook, including the current selection, formulas and unsaved edits.
 
-An MCP server that lets AI assistants read and edit workbooks open in Microsoft Excel on macOS.
+Gridski talks to Excel through Apple Events using JavaScript for Automation and `osascript`.
 
-It talks to the running Excel app through Apple Events (JavaScript for Automation via `osascript`), so it sees exactly what the analyst sees — unsaved edits, the current selection, live formulas.
+[**Build**](#build) · [Connect an MCP client](#use-with-an-mcp-client) · [Tools](#tools)
 
 ## Tools
 
